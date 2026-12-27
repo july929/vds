@@ -43,8 +43,8 @@ if [ "$DEVIRT" = "1" ] && [ -d "$DEVIRT_DIR" ]; then
     bash sedPatch-pve-qemu-kvm11-anti-dection.sh
 
     # 2. SMBIOS replacement
-    cp "$DEVIRT_DIR/smbios.h" include/hw/firmware/smbios.h
-    cp "$DEVIRT_DIR/smbios.c" hw/smbios/smbios.c
+    # cp "$DEVIRT_DIR/smbios.h" include/hw/firmware/smbios.h
+    # cp "$DEVIRT_DIR/smbios.c" hw/smbios/smbios.c
 
     # 3. Seabios boot splash replacement
     cp "$DEVIRT_DIR/bootsplash.jpg" pc-bios/bootsplash.jpg
